@@ -16,6 +16,15 @@ export default function SimMechanics() {
           <div className="Simulators-pane">
             <div className="SimButton">
               <SimDescriptor
+                buttonLabel="Simulacion RL_20261"
+                pathUrl={dataSim.simRoLa20261.path}
+                imgDir={dataSim.simRoLa20261.icon}
+                title={dataSim.simRoLa20261.title}
+                abstract={dataSim.simRoLa20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
                 buttonLabel="Simulacion PM_20241"
                 pathUrl={dataSim.simPeMa20241.path}
                 imgDir={dataSim.simPeMa20241.icon}

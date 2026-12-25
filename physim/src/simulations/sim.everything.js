@@ -16,6 +16,24 @@ export default function SimEverything() {
           <div className="Simulators-pane">
             <div className="SimButton">
               <SimDescriptor
+                buttonLabel="Simulacion RL_20261"
+                pathUrl={dataSim.simRoLa20261.path}
+                imgDir={dataSim.simRoLa20261.icon}
+                title={dataSim.simRoLa20261.title}
+                abstract={dataSim.simRoLa20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion SL_20261"
+                pathUrl={dataSim.simStLi20261.path}
+                imgDir={dataSim.simStLi20261.icon}
+                title={dataSim.simStLi20261.title}
+                abstract={dataSim.simStLi20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
                 buttonLabel="Simulacion ET"
                 pathUrl={dataSim.simEnTr.path}
                 imgDir={dataSim.simEnTr.icon}

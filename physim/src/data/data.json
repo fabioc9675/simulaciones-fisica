@@ -768,6 +768,38 @@
     "icon": "resources/logos/Sim_TC20252_400x400.jpeg"
   },
   
+  "simRoLa20261": {
+    "path": "/simulaciones-fisica/RocketLaunch20261",
+    "title": "Simulador físico de cohetes",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_1/RocketLaunch/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/RocketLaunch/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/RocketLaunch/act.pdf&embedded=true",
+    "author": [
+      "Mateo González"
+    ],
+    "email": [
+      "mateo.gonzalez@udea.edu.co"
+    ],
+    "abst": "Simulador interactivo de cohetes multietapa que utiliza mecánica clásica, masa variable y arrastre exponencial para modelar lanzamientos e inserciones orbitales mediante integración numérica.",
+    "icon": "resources/logos/Sim_RL20261_400x400.jpg"
+  },
+  "simStLi20261": {
+    "path": "/simulaciones-fisica/StellarLife20261",
+    "title": "Vida de una estrella",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_1/StellarLife/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/StellarLife/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/StellarLife/act.pdf&embedded=true",
+    "author": [
+      "Miguel Angel Pico Arenas",
+      "Kevin Orlando Vargas Sotelo"
+    ],
+    "email": [
+      "miguel.pico@udea.edu.co",
+      "kevin.vargas@udea.edu.co"
+    ],
+    "abst": "Simulación interactiva que representa la evolución estelar a partir de la masa inicial, estimando temperatura, radio, luminosidad y tiempo de vida.",
+    "icon": "resources/logos/Sim_SL20261_400x400.png"
+  },
   "sim01": {
     "path": "/simulaciones-fisica/simul_01",
     "title": "Gravitación universal",

@@ -16,6 +16,15 @@ export default function SimModern() {
           <div className="Simulators-pane">
             <div className="SimButton">
               <SimDescriptor
+                buttonLabel="Simulacion SL_20261"
+                pathUrl={dataSim.simStLi20261.path}
+                imgDir={dataSim.simStLi20261.icon}
+                title={dataSim.simStLi20261.title}
+                abstract={dataSim.simStLi20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
                 buttonLabel="Simulacion SG_20252"
                 pathUrl={dataSim.simStGe20252.path}
                 imgDir={dataSim.simStGe20252.icon}

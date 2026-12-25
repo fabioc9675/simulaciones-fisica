@@ -803,6 +803,36 @@ export default function App() {
           <Route
             forceRefresh={true}
             exact
+            path={dataSim.simRoLa20261.path}
+            component={() => (
+              <SimFrame
+                paneTitle={dataSim.simRoLa20261.title}
+                url={dataSim.simRoLa20261.url}
+                doc={dataSim.simRoLa20261.doc}
+                act={dataSim.simRoLa20261.act}
+                author={dataSim.simRoLa20261.author}
+                email={dataSim.simRoLa20261.email}
+              />
+            )}
+          />
+          <Route
+            forceRefresh={true}
+            exact
+            path={dataSim.simStLi20261.path}
+            component={() => (
+              <SimFrame
+                paneTitle={dataSim.simStLi20261.title}
+                url={dataSim.simStLi20261.url}
+                doc={dataSim.simStLi20261.doc}
+                act={dataSim.simStLi20261.act}
+                author={dataSim.simStLi20261.author}
+                email={dataSim.simStLi20261.email}
+              />
+            )}
+          />
+          <Route
+            forceRefresh={true}
+            exact
             path={dataSim.sim01.path}
             component={() => (
               <SimFrame
