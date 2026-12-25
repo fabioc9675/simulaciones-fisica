@@ -16,6 +16,15 @@ export default function SimWaves() {
           <div className="Simulators-pane">
             <div className="SimButton">
               <SimDescriptor
+                buttonLabel="Simulacion FD_20262"
+                pathUrl={dataSim.simFrDi20262.path}
+                imgDir={dataSim.simFrDi20262.icon}
+                title={dataSim.simFrDi20262.title}
+                abstract={dataSim.simFrDi20262.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
                 buttonLabel="Simulacion OG_20251"
                 pathUrl={dataSim.simOpGe20251.path}
                 imgDir={dataSim.simOpGe20251.icon}
@@ -91,6 +100,15 @@ export default function SimWaves() {
 
         <div className="SimFrame">
           <div className="Simulators-pane">
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion GP_20261"
+                pathUrl={dataSim.simGaPu20261.path}
+                imgDir={dataSim.simGaPu20261.icon}
+                title={dataSim.simGaPu20261.title}
+                abstract={dataSim.simGaPu20261.abst}
+              />
+            </div>
             <div className="SimButton">
               <SimDescriptor
                 buttonLabel="Simulacion NO_20252"

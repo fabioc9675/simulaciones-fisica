@@ -16,6 +16,24 @@ export default function SimTermo() {
           <div className="Simulators-pane">
             <div className="SimButton">
               <SimDescriptor
+                buttonLabel="Simulacion RH_20261"
+                pathUrl={dataSim.simRaHe20261.path}
+                imgDir={dataSim.simRaHe20261.icon}
+                title={dataSim.simRaHe20261.title}
+                abstract={dataSim.simRaHe20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion PI_20261"
+                pathUrl={dataSim.simPoIn20261.path}
+                imgDir={dataSim.simPoIn20261.icon}
+                title={dataSim.simPoIn20261.title}
+                abstract={dataSim.simPoIn20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
                 buttonLabel="Simulacion TC_20252"
                 pathUrl={dataSim.simThCo20252.path}
                 imgDir={dataSim.simThCo20252.icon}
@@ -46,6 +64,15 @@ export default function SimTermo() {
 
         <div className="SimFrame">
           <div className="Simulators-pane">
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion GB_20261"
+                pathUrl={dataSim.simGaBo20261.path}
+                imgDir={dataSim.simGaBo20261.icon}
+                title={dataSim.simGaBo20261.title}
+                abstract={dataSim.simGaBo20261.abst}
+              />
+            </div>
             <div className="SimButton">
               <SimDescriptor
                 buttonLabel="Simulacion SE_20251"

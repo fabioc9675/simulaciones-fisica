@@ -16,6 +16,15 @@ export default function SimMechanics() {
           <div className="Simulators-pane">
             <div className="SimButton">
               <SimDescriptor
+                buttonLabel="Simulacion BB_20261"
+                pathUrl={dataSim.simBuBi20261.path}
+                imgDir={dataSim.simBuBi20261.icon}
+                title={dataSim.simBuBi20261.title}
+                abstract={dataSim.simBuBi20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
                 buttonLabel="Simulacion RL_20261"
                 pathUrl={dataSim.simRoLa20261.path}
                 imgDir={dataSim.simRoLa20261.icon}
@@ -82,6 +91,33 @@ export default function SimMechanics() {
 
         <div className="SimFrame">
           <div className="Simulators-pane">
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion LT_20261"
+                pathUrl={dataSim.simLaTo20261.path}
+                imgDir={dataSim.simLaTo20261.icon}
+                title={dataSim.simLaTo20261.title}
+                abstract={dataSim.simLaTo20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion CE_20261"
+                pathUrl={dataSim.simCoEf20261.path}
+                imgDir={dataSim.simCoEf20261.icon}
+                title={dataSim.simCoEf20261.title}
+                abstract={dataSim.simCoEf20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion LP_20261"
+                pathUrl={dataSim.simLaPo20261.path}
+                imgDir={dataSim.simLaPo20261.icon}
+                title={dataSim.simLaPo20261.title}
+                abstract={dataSim.simLaPo20261.abst}
+              />
+            </div>
             <div className="SimButton">
               <SimDescriptor
                 buttonLabel="Simulacion TB_20242"

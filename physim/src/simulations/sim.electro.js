@@ -16,6 +16,15 @@ export default function SimElectro() {
           <div className="Simulators-pane">
             <div className="SimButton">
               <SimDescriptor
+                buttonLabel="Simulacion EF_20262"
+                pathUrl={dataSim.simElFi20262.path}
+                imgDir={dataSim.simElFi20262.icon}
+                title={dataSim.simElFi20262.title}
+                abstract={dataSim.simElFi20262.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
                 buttonLabel="Simulacion CM_20242"
                 pathUrl={dataSim.simCyMo20242.path}
                 imgDir={dataSim.simCyMo20242.icon}

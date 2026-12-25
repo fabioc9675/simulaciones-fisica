@@ -16,6 +16,159 @@ export default function SimEverything() {
           <div className="Simulators-pane">
             <div className="SimButton">
               <SimDescriptor
+                buttonLabel="Simulacion LT_20261"
+                pathUrl={dataSim.simLaTo20261.path}
+                imgDir={dataSim.simLaTo20261.icon}
+                title={dataSim.simLaTo20261.title}
+                abstract={dataSim.simLaTo20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion CE_20261"
+                pathUrl={dataSim.simCoEf20261.path}
+                imgDir={dataSim.simCoEf20261.icon}
+                title={dataSim.simCoEf20261.title}
+                abstract={dataSim.simCoEf20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion BB_20261"
+                pathUrl={dataSim.simBuBi20261.path}
+                imgDir={dataSim.simBuBi20261.icon}
+                title={dataSim.simBuBi20261.title}
+                abstract={dataSim.simBuBi20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion LP_20261"
+                pathUrl={dataSim.simLaPo20261.path}
+                imgDir={dataSim.simLaPo20261.icon}
+                title={dataSim.simLaPo20261.title}
+                abstract={dataSim.simLaPo20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion RH_20261"
+                pathUrl={dataSim.simRaHe20261.path}
+                imgDir={dataSim.simRaHe20261.icon}
+                title={dataSim.simRaHe20261.title}
+                abstract={dataSim.simRaHe20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion GP_20261"
+                pathUrl={dataSim.simGaPu20261.path}
+                imgDir={dataSim.simGaPu20261.icon}
+                title={dataSim.simGaPu20261.title}
+                abstract={dataSim.simGaPu20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion DC_20261"
+                pathUrl={dataSim.simDyCa20261.path}
+                imgDir={dataSim.simDyCa20261.icon}
+                title={dataSim.simDyCa20261.title}
+                abstract={dataSim.simDyCa20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion GL_20261"
+                pathUrl={dataSim.simGrLe20261.path}
+                imgDir={dataSim.simGrLe20261.icon}
+                title={dataSim.simGrLe20261.title}
+                abstract={dataSim.simGrLe20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion GB_20261"
+                pathUrl={dataSim.simGaBo20261.path}
+                imgDir={dataSim.simGaBo20261.icon}
+                title={dataSim.simGaBo20261.title}
+                abstract={dataSim.simGaBo20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion VM_20261"
+                pathUrl={dataSim.simVoMu20261.path}
+                imgDir={dataSim.simVoMu20261.icon}
+                title={dataSim.simVoMu20261.title}
+                abstract={dataSim.simVoMu20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion PI_20261"
+                pathUrl={dataSim.simPoIn20261.path}
+                imgDir={dataSim.simPoIn20261.icon}
+                title={dataSim.simPoIn20261.title}
+                abstract={dataSim.simPoIn20261.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion KG_20262"
+                pathUrl={dataSim.simKeGe20262.path}
+                imgDir={dataSim.simKeGe20262.icon}
+                title={dataSim.simKeGe20262.title}
+                abstract={dataSim.simKeGe20262.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion DG_20262"
+                pathUrl={dataSim.simDiGe20262.path}
+                imgDir={dataSim.simDiGe20262.icon}
+                title={dataSim.simDiGe20262.title}
+                abstract={dataSim.simDiGe20262.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion EP_20262"
+                pathUrl={dataSim.simEnPh20262.path}
+                imgDir={dataSim.simEnPh20262.icon}
+                title={dataSim.simEnPh20262.title}
+                abstract={dataSim.simEnPh20262.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion LD_20262"
+                pathUrl={dataSim.simLePh20262.path}
+                imgDir={dataSim.simLePh20262.icon}
+                title={dataSim.simLePh20262.title}
+                abstract={dataSim.simLePh20262.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion EF_20262"
+                pathUrl={dataSim.simElFi20262.path}
+                imgDir={dataSim.simElFi20262.icon}
+                title={dataSim.simElFi20262.title}
+                abstract={dataSim.simElFi20262.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
+                buttonLabel="Simulacion FD_20262"
+                pathUrl={dataSim.simFrDi20262.path}
+                imgDir={dataSim.simFrDi20262.icon}
+                title={dataSim.simFrDi20262.title}
+                abstract={dataSim.simFrDi20262.abst}
+              />
+            </div>
+            <div className="SimButton">
+              <SimDescriptor
                 buttonLabel="Simulacion RL_20261"
                 pathUrl={dataSim.simRoLa20261.path}
                 imgDir={dataSim.simRoLa20261.icon}

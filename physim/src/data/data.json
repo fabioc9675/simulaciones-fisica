@@ -768,6 +768,287 @@
     "icon": "resources/logos/Sim_TC20252_400x400.jpeg"
   },
   
+  "simLaTo20261": {
+    "path": "/simulaciones-fisica/LagrangianTop20261",
+    "title": "Trompo lagrangiano",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_1/LagrangianTop/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/LagrangianTop/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/LagrangianTop/act.pdf&embedded=true",
+    "author": [
+      "Hugo Fernando Bocanegra Sánchez"
+    ],
+    "email": [
+      "hugo.bocanegra@udea.edu.co"
+    ],
+    "abst": "Simulación 3D interactiva de un trompo simétrico ideal, resolviendo ecuaciones de Euler-Lagrange para modelar precesión, nutación y spin de forma estrictamente conservativa.",
+    "icon": "resources/logos/Sim_LT20261_400x400.png"
+  },
+  "simCoEf20261": {
+    "path": "/simulaciones-fisica/CoriolisEffect20261",
+    "title": "Efecto Coriolis",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_1/CoriolisEffect/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/CoriolisEffect/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/CoriolisEffect/act.pdf&embedded=true",
+    "author": [
+      "Kevin Albeiro Zapata Ciro"
+    ],
+    "email": [
+      "Albeiro.zapata@udea.edu.co"
+    ],
+    "abst": "Simulación que permite observar el efecto Coriolis para un sistema 2D comparando un observador inercial con uno no inercial.",
+    "icon": "resources/logos/Sim_CE20261_400x400.png"
+  },
+  "simBuBi20261": {
+    "path": "/simulaciones-fisica/BunimovichBilliard20261",
+    "title": "Billar de Bunimovich caótico",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_1/BunimovichBilliard/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/BunimovichBilliard/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/BunimovichBilliard/act.pdf&embedded=true",
+    "author": [
+      "Santiago Hernández Torres"
+    ],
+    "email": [
+      "santiago.hernandez1@udea.edu.co"
+    ],
+    "abst": "Partículas en un estadio geométrico demuestran caos determinista: trayectorias casi idénticas divergen exponencialmente tras múltiples rebotes.",
+    "icon": "resources/logos/Sim_BB20261_400x400.png"
+  },
+  "simLaPo20261": {
+    "path": "/simulaciones-fisica/LagrangePoints20261",
+    "title": "Puntos de Lagrange del sistema Tierra-Luna",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_1/LagrangePoints/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/LagrangePoints/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/LagrangePoints/act.pdf&embedded=true",
+    "author": [
+      "Juliana del Valle Pérez",
+      "Juan Fernando Jaramillo"
+    ],
+    "email": [
+      "juliana.delvalle1@udea.edu.co",
+      "juanf.jaramillo@udea.edu.co"
+    ],
+    "abst": "Simulación del movimiento de un cohete en el sistema Tierra-Luna con los puntos de Lagrange.",
+    "icon": "resources/logos/Sim_LP20261_400x400.png"
+  },
+  "simRaHe20261": {
+    "path": "/simulaciones-fisica/RadiativeHeat20261",
+    "title": "Transferencia de calor por radiación",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_1/RadiativeHeat/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/RadiativeHeat/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/RadiativeHeat/act.pdf&embedded=true",
+    "author": [
+      "Mateo Caballero Serna",
+      "Juan Pablo Otalvaro",
+      "Sebastian Gaviria Giraldo"
+    ],
+    "email": [
+      "mateo.caballero@udea.edu.co",
+      "juan.otalvaro1@udea.edu.co",
+      "sebastian.gaviriag@udea.edu.co"
+    ],
+    "abst": "Simulación interactiva que modela la transferencia de calor por radiación térmica, fundamentada en las leyes de Stefan-Boltzmann y Planck, con parámetros físicos ajustables.",
+    "icon": "resources/logos/Sim_RH20261_400x400.png"
+  },
+  "simGaPu20261": {
+    "path": "/simulaciones-fisica/GaussianPulses20261",
+    "title": "Pulsos gaussianos unidimensionales",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_1/GaussianPulses/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/GaussianPulses/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/GaussianPulses/act.pdf&embedded=true",
+    "author": [
+      "Jose Daniel Villada Godoy",
+      "Tomás Gómez Zuleta"
+    ],
+    "email": [
+      "jdaniel.villada@udea.edu.co",
+      "tomas.gomez@udea.edu.co"
+    ],
+    "abst": "Modela, con pulsos gaussianos unidimensionales, cómo cambia una onda electromagnética cuando ingresa en un medio material.",
+    "icon": "resources/logos/Sim_GP20261_400x400.png"
+  },
+  "simDyCa20261": {
+    "path": "/simulaciones-fisica/DynamicCasimir20261",
+    "title": "Casimir dinámico luminoso",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_1/DynamicCasimir/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/DynamicCasimir/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/DynamicCasimir/act.pdf&embedded=true",
+    "author": [
+      "Juan Jose Montoya Sanchez",
+      "Jose David Ortiz Campo"
+    ],
+    "email": [
+      "juan.montoya110@udea.edu.co",
+      "jose.ortizc@udea.edu.co"
+    ],
+    "abst": "Simulación de luz generada en una cavidad de espejos por oscilación dinámica del vacío.",
+    "icon": "resources/logos/Sim_DC20261_400x400.png"
+  },
+  "simGrLe20261": {
+    "path": "/simulaciones-fisica/GravitationalLens20261",
+    "title": "Lentes gravitacionales",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_1/GravitationalLens/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/GravitationalLens/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/GravitationalLens/act.pdf&embedded=true",
+    "author": [
+      "Natalia Echeverri Duran"
+    ],
+    "email": [
+      "natalia.echeverrid@udea.edu.co"
+    ],
+    "abst": "Simulación interactiva de la deflexión de luz por masas compactas, modelando lentes gravitacionales y el Anillo de Einstein predichos por la Relatividad General.",
+    "icon": "resources/logos/Sim_GL20261_400x400.png"
+  },
+  "simGaBo20261": {
+    "path": "/simulaciones-fisica/GaltonBoard20261",
+    "title": "Máquina de Galton",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_1/GaltonBoard/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/GaltonBoard/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/GaltonBoard/act.pdf&embedded=true",
+    "author": [
+      "Lizeth D. Jaramillo G.",
+      "Karen M. Serna B."
+    ],
+    "email": [
+      "lizethd.jaramillog@udea.edu.co",
+      "karen.sernab@udea.edu.co"
+    ],
+    "abst": "Explora de forma visual e interactiva la distribución normal y la uniforme mediante la Máquina de Galton y un laboratorio de simulación dinámica.",
+    "icon": "resources/logos/Sim_GB20261_400x400.png"
+  },
+  "simVoMu20261": {
+    "path": "/simulaciones-fisica/VolcanoMuography20261",
+    "title": "Muografía de volcanes",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_1/VolcanoMuography/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/VolcanoMuography/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/VolcanoMuography/act.pdf&embedded=true",
+    "author": [
+      "Juan José Palacio Pérez"
+    ],
+    "email": [
+      "juan.palacio10@udea.edu.co"
+    ],
+    "abst": "Simula un detector de muones en la base de un volcán, que realiza una gráfica de densidad para conocer su tomografía interna.",
+    "icon": "resources/logos/Sim_VM20261_400x400.png"
+  },
+  "simPoIn20261": {
+    "path": "/simulaciones-fisica/PostMortemInterval20261",
+    "title": "Intervalo post-mortem",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_1/PostMortemInterval/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/PostMortemInterval/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_1/PostMortemInterval/act.pdf&embedded=true",
+    "author": [
+      "Luisa Fernanda Giraldo Valencia",
+      "David Gómez Vallejo"
+    ],
+    "email": [
+      "luisa.giraldo7@udea.edu.co",
+      "david.gomezv@udea.edu.co"
+    ],
+    "abst": "Simulación que estima el intervalo post-mortem usando la temperatura, la humedad y la entomofauna cadavérica.",
+    "icon": "resources/logos/Sim_PI20261_400x400.png"
+  },
+  "simKeGe20262": {
+    "path": "/simulaciones-fisica/KerrGeodesics20262",
+    "title": "Caída geodésica en Kerr",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_2/KerrGeodesics/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_2/KerrGeodesics/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_2/KerrGeodesics/act.pdf&embedded=true",
+    "author": [
+      "Tomás Uberney Gómez González"
+    ],
+    "email": [
+      "tomas.gomezg@udea.edu.co"
+    ],
+    "abst": "Simulación interactiva de geodésicas en el espacio-tiempo de Kerr: caída de partículas, ergosfera, horizontes, órbitas prógradas y retrógradas, ISCO y arrastre de marcos.",
+    "icon": "resources/logos/Sim_KG20262_400x400.png"
+  },
+  "simDiGe20262": {
+    "path": "/simulaciones-fisica/DifferentialGeometry20262",
+    "title": "Geometría diferencial para física",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_2/DifferentialGeometry/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_2/DifferentialGeometry/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_2/DifferentialGeometry/act.pdf&embedded=true",
+    "author": [
+      "Santiago Eduardo Aristizabal Montoya"
+    ],
+    "email": [
+      "eduardo.aristizabal@udea.edu.co"
+    ],
+    "abst": "Construye superficies, calcula su curvatura y la aplica a geodésicas, péndulo de Foucault, desviación geodésica, peonza asimétrica y geometría de Schwarzschild.",
+    "icon": "resources/logos/Sim_DG20262_400x400.png"
+  },
+  "simEnPh20262": {
+    "path": "/simulaciones-fisica/EntangledPhotons20262",
+    "title": "Fuente de fotones entrelazados",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_2/EntangledPhotons/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_2/EntangledPhotons/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_2/EntangledPhotons/act.pdf&embedded=true",
+    "author": [
+      "Jerónimo Loaiza Sarmiento",
+      "Miguel Ángel Giraldo",
+      "Felipe Quitián Gallego"
+    ],
+    "email": [
+      "jeronimo.loaiza@udea.edu.co",
+      "miguel.giraldo2@udea.edu.co",
+      "felipe.quitiang@udea.edu.co"
+    ],
+    "abst": "Simulación interactiva de una fuente BBO tipo I cruzada de fotones entrelazados para explorar polarización, curvas de visibilidad y desigualdad CHSH.",
+    "icon": "resources/logos/Sim_EP20262_400x400.png"
+  },
+  "simLePh20262": {
+    "path": "/simulaciones-fisica/LedPhysics20262",
+    "title": "Física del diodo LED",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_2/LedPhysics/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_2/LedPhysics/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_2/LedPhysics/act.pdf&embedded=true",
+    "author": [
+      "Eyderson Jaramillo Balanta"
+    ],
+    "email": [
+      "eyderson.jaramillo@udea.edu.co"
+    ],
+    "abst": "Simulación interactiva de la unión p-n de un LED: diagrama de bandas, recombinación radiativa, curva corriente-voltaje y espectro de emisión según material y temperatura.",
+    "icon": "resources/logos/Sim_LD20262_400x400.png"
+  },
+  "simElFi20262": {
+    "path": "/simulaciones-fisica/ElectricFields20262",
+    "title": "Campos eléctricos: problemas clásicos",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_2/ElectricFields/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_2/ElectricFields/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_2/ElectricFields/act.pdf&embedded=true",
+    "author": [
+      "Sofía Moscoso",
+      "Laura Bolívar",
+      "Angélica Vanegas"
+    ],
+    "email": [
+      "sofia.moscoso@udea.edu.co",
+      "laura.velasquezb1@udea.edu.co",
+      "angelica.vanegas@udea.edu.co"
+    ],
+    "abst": "Campo eléctrico 3D de un alambre infinito, una esfera conductora y un anillo: líneas de campo y fuerza sobre una carga de prueba.",
+    "icon": "resources/logos/Sim_EF20262_400x400.png"
+  },
+  "simFrDi20262": {
+    "path": "/simulaciones-fisica/FraunhoferDiffraction20262",
+    "title": "Difracción de plano lejano (Fraunhofer)",
+    "url": "https://raw.githubusercontent.com/fabioc9675/PhysicsSimulators/devFabian/PhysicsProjects/2026_2/FraunhoferDiffraction/sketch.js",
+    "doc": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_2/FraunhoferDiffraction/phy.pdf&embedded=true",
+    "act": "https://docs.google.com/gview?url=https://github.com/fabioc9675/PhysicsSimulators/raw/devFabian/PhysicsProjects/2026_2/FraunhoferDiffraction/act.pdf&embedded=true",
+    "author": [
+      "José Manuel Camacho Olaya",
+      "Juan Esteban Garces Duran",
+      "Sebastián Eladio Mena Torres"
+    ],
+    "email": [
+      "jose.camacho1@udea.edu.co",
+      "juan.garces2@udea.edu.co",
+      "sebastian.mena@udea.edu.co"
+    ],
+    "abst": "Visualiza la difracción de Fraunhofer en dos dimensiones mediante aperturas de distintas geometrías y una transformada rápida de Fourier.",
+    "icon": "resources/logos/Sim_FD20262_400x400.png"
+  },
   "simRoLa20261": {
     "path": "/simulaciones-fisica/RocketLaunch20261",
     "title": "Simulador físico de cohetes",
