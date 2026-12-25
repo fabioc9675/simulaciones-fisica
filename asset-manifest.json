@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/simulaciones-fisica/static/css/main.5afef3f6.css",
-    "main.js": "/simulaciones-fisica/static/js/main.abb46803.js",
+    "main.js": "/simulaciones-fisica/static/js/main.8bf1b17b.js",
     "index.html": "/simulaciones-fisica/index.html",
     "main.5afef3f6.css.map": "/simulaciones-fisica/static/css/main.5afef3f6.css.map",
-    "main.abb46803.js.map": "/simulaciones-fisica/static/js/main.abb46803.js.map"
+    "main.8bf1b17b.js.map": "/simulaciones-fisica/static/js/main.8bf1b17b.js.map"
   },
   "entrypoints": [
     "static/css/main.5afef3f6.css",
-    "static/js/main.abb46803.js"
+    "static/js/main.8bf1b17b.js"
   ]
 }
