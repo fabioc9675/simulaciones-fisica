@@ -75,4 +75,11 @@ Algunas simulaciones cargan imágenes o sonidos con la dirección completa del r
 
 ## Créditos y licencia
 
-Los autores de cada simulación aparecen en la página. La licencia de uso está en definición; mientras tanto, para reutilizar el material escriba a fabian.castano@udea.edu.co.
+Los autores de cada simulación aparecen en la página.
+
+- **Código de la página:** licencia [MIT](LICENSE).
+- **Simulaciones y documentos:** están en [PhysicsSimulators](https://github.com/fabioc9675/PhysicsSimulators), con licencia MIT para el código y CC BY 4.0 para los documentos.
+
+Estas licencias no cubren el material de terceros, que conserva la suya: la librería grafica.js (LGPL-3.0), los logos de la Universidad de Antioquia y las imágenes tomadas de otras fuentes.
+
+*License: code under MIT. Third-party material (libraries, logos and images from other sources) keeps its own license.*
