@@ -1,13 +1,13 @@
 # Simulaciones de física: página web
 
-Página con simulaciones de física hechas por estudiantes de la Universidad de Antioquia (Medellín, Colombia).
+Página con simulaciones de física hechas por estudiantes de la Universidad de Antioquia (Medellín, Colombia). Se despliega como página estática en GitHub Pages.
 
 - **Página:** https://fabioc9675.github.io/simulaciones-fisica
 - **Código y documentos de las simulaciones:** https://github.com/fabioc9675/PhysicsSimulators
 
-*English summary: this repository contains the web page (React) and [PhysicsSimulators](https://github.com/fabioc9675/PhysicsSimulators) contains the simulations (p5.js), their theory and their activities. Both are public. The steps below explain how to run the page on your computer, how to publish your own copy and how to add a simulation. The current version is in the branch `devFabian`.*
+*English summary: this repository contains the web page (React) and [PhysicsSimulators](https://github.com/fabioc9675/PhysicsSimulators) contains the simulations (p5.js), their theory and their activities. Both are public. The steps below explain how to run the page on your computer, how to publish your own copy and how to add a simulation. The main branch is `main`; the page reads the simulations from the branch `devFabian`.*
 
-La versión actual está en la rama `devFabian`.
+La rama principal es `main`. La página lee las simulaciones desde la rama `devFabian`, donde se suben primero los cambios.
 
 ## 1. Usar las simulaciones
 
@@ -18,7 +18,7 @@ No hay que instalar nada: abra la página, elija una simulación y use los contr
 Necesita [Git](https://git-scm.com), [Node.js](https://nodejs.org) (probado con la versión 16) y conexión a internet, porque la página lee las simulaciones desde GitHub.
 
 ```bash
-git clone -b devFabian https://github.com/fabioc9675/simulaciones-fisica.git
+git clone https://github.com/fabioc9675/simulaciones-fisica.git
 cd simulaciones-fisica/physim
 npm ci
 npm start
@@ -32,7 +32,7 @@ La página abre en http://localhost:3000/simulaciones-fisica/. Los avisos (*warn
 2. Descargue su copia:
 
    ```bash
-   git clone -b devFabian https://github.com/SU-USUARIO/simulaciones-fisica.git
+   git clone https://github.com/SU-USUARIO/simulaciones-fisica.git
    cd simulaciones-fisica/physim
    npm ci
    ```
